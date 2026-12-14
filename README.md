@@ -61,7 +61,7 @@
 
 ## 📊 GitHub Stats
 <!-- Блоки автоматической статистики кода (генерируются сами) -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sergey_747)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sergey-747)
 
 ## 📂 Мои проекты
 * **[Web-UI-Automation-Pytest](ссылка):** Фреймворк для UI-тестирования интернет-магазина. Использует **Python + Pytest + Selenium**. Реализован паттерн Page Object Model (POM), настроена генерация красивых отчетов **Allure Report**.

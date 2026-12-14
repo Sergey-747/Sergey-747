@@ -63,8 +63,9 @@
 <!-- Блоки автоматической статистики кода (генерируются сами) -->
 ![](https://vercel.app)
 ![](https://vercel.app)
+![] (https://github-readme-stats?username=Sergey_747)
 
-## 📂 Основные фреймворки автоматизации (примеры)
+## 📂 Мои проекты
 * **[Web-UI-Automation-Pytest](ссылка):** Фреймворк для UI-тестирования интернет-магазина. Использует **Python + Pytest + Selenium**. Реализован паттерн Page Object Model (POM), настроена генерация красивых отчетов **Allure Report**.
 * **[API-Testing-Framework](ссылка):** Автоматизация тестирования REST API с использованием библиотеки `requests` и валидацией JSON-схем через `pydantic`.
 ### 📡 [REST-API-Testing-Framework](ссылка_на_ваш_репозиторий)
@@ -76,7 +77,7 @@
   * Фикстуры Pytest для генерации динамических тестовых данных и автоматического управления авторизационными токенами (Bearer/Session).
     
 ##  💬 Связь со мной: 
-*   Telegram: https://t.me\G_Sergey_V13].
+*   Telegram: https://t.me/G_Sergey_V13].
 *   MAX:  <img src="icon/MAX.png" width="24" height="24" style="vertical-align: middle; margin-right: 5px;" alt="MAX"/>
 *   LinkedIn: [ссылка].
 *   Почта: serfre@mail.ru
